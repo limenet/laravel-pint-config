@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-pint-config` will be documented in this file.
 
+## v1.5.1 - 2026-12-12
+
+- `laravel-pint-config:publish` preserves the indentation and trailing newline of the existing `pint.json` (falls back to `pint.local.json`, then 4 spaces)
+
 ## v1.5.0 - 2026-10-11
 
 - Require PHP 8.3
